@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Local vector database & uploaded runtime data
+data/chroma_db/
+data/uploads/
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing & logs
+.pytest_cache/
+*.log
